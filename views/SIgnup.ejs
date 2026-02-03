@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<div>
+  <div>
+    <h1 
+    style="text-align:center; font-weight:bold; color:black;"
+    >SignUp</h1>
+
+  </div>
+  <form method="post" action="./SIgnup.ejs"
+    style="display:flex; flex-direction:column; gap:15px; width:300px; margin:auto; padding:20px; border:1px solid grey; border-radius:8px; background-color:#f9f9f9;">
+
+   <label for="name" 
+    style="font-size:20px; font-weight:bold; color:black;">Name</label>
+
+
+    <input type="text" id="name" required name="name"
+           style="padding:8px; border:1px solid grey; border-radius:5px;  "/>
+    
+    <label for="username" 
+    style="font-size:20px; font-weight:bold; color:black;">Username</label>
+
+
+    <input type="text" id="username" required name="username"
+           style="padding:8px; border:1px solid grey; border-radius:5px;  "/>
+
+
+    
+    <label for="email" 
+        style="font-size:16px; font-weight:bold; color:black;">Email</label>
+
+
+    <input type="email" id="email" required name="email"
+           style="padding:8px; border:1px solid grey; border-radius:5px;"/>
+    
+    <label for="password"
+         style="font-size:16px; font-weight:bold; color:black;">Password</label>
+
+
+    <input type="password" id="password" required name="password"
+           style="padding:8px; border:1px solid grey; border-radius:8px;"/>
+    
+    <button type="submit" 
+    
+            style="margin-top:10px; padding:10px; background-color:#007BFF; color:white; border:none; border-radius:5px; cursor:pointer; font-size:16px;">
+      Sign Up
+    </button>
+
+    <p style="font-size:16px; font-family:Arial; color:black;">
+        Already have an account? 
+        
+        <a href="https://www.google.com" 
+            style="color:#007BFF; text-decoration:none; font-weight:bold; margin-left:5px;">
+            Login
+        </a>
+</p>
+
+  </form>
+</div>
+</body>
+</html>

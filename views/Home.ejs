@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href="/input.css" /> -->
+   
+      
+</head>
+<body>
+    <!-- <h1 class="text-3xl">Hii from view</h1> -->
+
+<div>
+  <div>
+    <h1  
+    style="text-align:center; font-weight:bold; color:black; "
+    >Home</h1>
+
+  </div>
+    <form 
+        style="display:flex; flex-direction:column; gap:15px; width:300px; margin:auto; padding:20px; border:1px solid grey; border-radius:8px; background-color:#f9f9f9;">
+
+
+    
+    
+        <label for="url"
+         style="font-size:16px; font-weight:bold; color:black;">Your Url</label>
+
+
+        <input type="text" id="url" required 
+           style="padding:8px; border:1px solid grey; border-radius:8px;"/>
+    
+        <button type="submit" 
+    
+            style="margin-top:10px; padding:10px; background-color:#007BFF; color:white; border:none; border-radius:5px; cursor:pointer; font-size:16px;">
+            Generate
+    </button>
+
+    
+
+  </form>
+</div>
+
+
+    <table style="border: black 3px solid; margin-top: 55px">
+                <thead >
+                    <tr >
+                        <th style="border: grey 1px solid; ">Serial No.</th>
+                        <th style="border: grey 1px solid;">redirectUrl</th>
+                        <th style="border: grey 1px solid;">shortId</th>
+                        <th style="border: grey 1px solid;">visitHistory</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    
+                    
+                        
+                            <% allUrls.map((id, index)=>{ %>
+                            <tr style="border: grey 1px solid;">
+                                
+                                <td style="border: grey 1px solid;"><%= index+1 %></td>
+                                <td style="border: grey 1px solid; display: flex; justify-content: center"> <%= id.redirectUrl%></td> 
+                                <td style="border: grey 1px solid; padding-left: 5px; padding-right:5px"> 
+                                    
+                                    <a href="http://localhost:3030/<%= id.shortId %>" target="blank">  <%= id.shortId %></a>
+                                    
+                                   </td>
+                                <td style="border: grey 1px solid;"> <%= id.visitHistory.length%> </td>
+            
+                             <%   }) %>
+
+                            </tr>
+                                                         
+                    
+                </tbody>
+                
+                
+            </table>
+           
+    
+    
+
+    
+</body>
+</html>

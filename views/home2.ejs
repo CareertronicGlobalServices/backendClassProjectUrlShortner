@@ -1,0 +1,138 @@
+<%- include("partials/headers.ejs") %>
+
+<div class="container">
+       
+        <main class="main-content">
+            
+            <div class="leftColumn">
+                <h1 class="lcHeading">Shorten URLs with </h1>
+            
+
+                <h2 class="animated-text"></h2>
+                
+                <p class="description">
+                    Create professional branded short links in just one click. 
+                    Advanced link shortener featuring real-time analytics, QR code generation. 
+                    Monitor every click, conduct A/B testing, and maximize your marketing campaign performance.
+                </p>
+                
+                <div class="buttonContainer">
+                    <button class="lFirstButton">Start  for Free</button>
+                    <button class="lSecondButton">Explore Features</button>
+                </div>
+                
+                <p>Rated 4.9/5 by 2,500+ customers globally</p>
+            </div>
+
+           
+            <div class="rightColumn">
+                <h2 class="rHeading">Shorten your link instantly</h2>
+                
+                <div class="linkBox">
+                    <input type="text" placeholder="Enter your long URL here...">
+                    <button class="linkShortBtn">
+                        Shorten 
+                    </button>
+                </div>
+                
+                <div class="resultBox">
+                    <p><strong>YOUR SHORTENED LINK:</strong></p>
+                    <div class="short-link">https://dotlink.com/xyz789</div>
+                    
+                </div>
+                
+                
+                
+                <p class="note">No credit card needed • Start with 100 free links/month</p>
+            </div>
+        </main>
+
+       
+        <div class="free-plan-banner">
+            <div class="text">
+                <div class="dot"></div>
+                <span>Start with our free plan • Upgrade anytime</span>
+            </div>
+            <button class="btn-primary" style="padding: 10px 20px; font-size: 14px;">
+                Get Started Now
+            </button>
+        </div>
+    </div>
+
+    
+      <!-- Features Box -->
+     <div class="featuresContainer">
+        <div class="featureSection">
+            <h2 class="featureSectionTitle">Powerful Features with <span>Perfection & Privacy</span> </h2>
+            
+            <div class="featuresBox">
+                
+                <div class="featureCard">
+                    <div class="featureIcon">
+                        <i class="fas fa-infinity"></i>
+                    </div>
+                    <h3 class="featureTitle">Free <span>forever</span> plan</h3>
+                    <p class="feature-description">Up to 1,000 branded links with full features included at no cost.</p>
+                </div>
+
+               
+                <div class="featureCard">
+                    <div class="featureIcon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3 class="featureTitle">Custom <span>domain</span> support</h3>
+                    <p class="feature-description">Use your own domain name to create professional branded links.</p>
+                </div>
+
+                
+                <div class="featureCard">
+                    <div class="featureIcon">
+                        <i class="fas fa-credit-card"></i>
+                    </div>
+                    <h3 class="featureTitle">No <span>credit card</span> required</h3>
+                    <p class="feature-description">Start creating and shortening links instantly without any payment.</p>
+                </div>
+
+               
+                <div class="featureCard">
+                    <div class="featureIcon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="featureTitle">Rich <span>analytics</span> included</h3>
+                    <p class="feature-description">Track clicks, performance, and detailed metrics for all your links.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+
+      <h3 class="historyTitle">URL History & Analytics</h3>
+
+    <table class="historyTable">
+    <thead>
+        <tr>
+            <th>Serial No.</th>
+            <th>redirectUrl</th>
+            <th>shortId</th>
+            <th>visitHistory</th>
+            <!-- <th>Qr Code</th> -->
+        </tr>
+    </thead>
+    <tbody>
+        <!-- EJS Template Code -->
+        <% allUrls.map((id, index)=>{ %>
+        <tr>
+            <td class="serial-column"><%= index+1 %></td>
+            <td class="redirect-column"><%= id.redirectUrl %></td>
+            <td class="shortid-column">
+                <a href="http://localhost:3030/<%= id.shortId %>" target="blank" class="short-link">
+                    <%= id.shortId %>
+                </a>
+            </td>
+            <td class="visits-column"><%= id.visitHistory.length %></td>
+        </tr>
+        <% }) %>
+    </tbody>
+</table>

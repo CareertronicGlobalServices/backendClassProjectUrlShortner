@@ -2,6 +2,14 @@
   "name": "url-shortner",
   "version": "1.0.0",
   "description": "Url Shorther",
+  "homepage": "https://github.com/CareertronicGlobalServices/backendClassProjectUrlShortner#readme",
+  "bugs": {
+    "url": "https://github.com/CareertronicGlobalServices/backendClassProjectUrlShortner/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CareertronicGlobalServices/backendClassProjectUrlShortner.git"
+  },
   "license": "ISC",
   "author": "Shubham",
   "type": "commonjs",
@@ -11,8 +19,13 @@
     "start": "nodemon index.js"
   },
   "dependencies": {
+    "@tailwindcss/cli": "^4.1.18",
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
     "mongoose": "^9.1.4",
     "nodemon": "^3.1.11",
-    "short-id": "^0.1.0-1"
+    "short-id": "^0.1.0-1",
+    "tailwindcss": "^4.1.18",
+    "uuid": "^13.0.0"
   }
 }

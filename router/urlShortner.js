@@ -2,6 +2,8 @@ const express= require("express");
 const router = express.Router();
 const {handleGenerateNewShortUrl, handleRedirectUrl, handleGetAnalytics} = require("../controller/urlShortner")
 
+
+
 router.post("/", handleGenerateNewShortUrl )
 
 
