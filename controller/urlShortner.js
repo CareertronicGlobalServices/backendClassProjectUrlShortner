@@ -61,4 +61,9 @@ async function handleGetAnalytics(req , res){
     })
 
 }
-module.exports = {handleGenerateNewShortUrl, handleRedirectUrl,handleGetAnalytics}
+
+async function getAllUrls(req, res){
+    const allUrls = await urlModel.find({})
+    return res.render("home2", {allUrls})
+}
+module.exports = {handleGenerateNewShortUrl, handleRedirectUrl,handleGetAnalytics, getAllUrls}
